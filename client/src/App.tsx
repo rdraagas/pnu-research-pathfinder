@@ -20,7 +20,8 @@ interface AnalysisResult {
   };
 }
 
-const API_URL = "http://192.168.1.5:3000";
+
+const API_URL = "https://pnu-research-pathfinder.onrender.com";
 
 function App() {
   const [topic, setTopic] = useState("");
