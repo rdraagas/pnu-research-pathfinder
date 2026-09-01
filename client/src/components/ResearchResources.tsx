@@ -17,12 +17,6 @@ function ResearchResources() {
         <div className="resource-grid">
           {researchResources.map((resource) => (
             <article className="resource-card" key={resource.name}>
-              <div className="resource-top">
-                <span className="resource-badge">
-                  {resource.access}
-                </span>
-              </div>
-
               <h3>{resource.name}</h3>
 
               <p>{resource.description}</p>
