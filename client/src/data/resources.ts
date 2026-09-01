@@ -2,7 +2,7 @@ export interface ResearchResource {
   name: string;
   description: string;
   url: string;
-  access: "PNU Library" | "Philippine e-Journals" | "External" | "ProQuest" | "Emerald" | "Cambridge Journals" | "Taylor & Francis" | "Gale Virtual Reference Library";
+  access: "PNU Library" | "PNU Library" | "Philippine e-Journals" | "External" | "ProQuest" | "Emerald" | "Cambridge Journals" | "Taylor & Francis" | "Gale Virtual Reference Library";
 }
 
 export const researchResources: ResearchResource[] = [
