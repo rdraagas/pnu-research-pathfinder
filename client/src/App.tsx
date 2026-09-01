@@ -69,7 +69,7 @@ function App() {
       <header className="hero">
         <div className="container">
           <p className="eyebrow">
-            PNU E-Resources Pathfinder
+            Information Retrieval Digital ToolKit
           </p>
 
           <h1>
